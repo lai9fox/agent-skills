@@ -1,0 +1,2 @@
+description = "主持需求评审"
+prompt = "请用 activate_skill 激活已安装的 issue-review，按该技能执行。输入可为空、一句想法或目标 Issue 链接。用户输入：{{args}}"

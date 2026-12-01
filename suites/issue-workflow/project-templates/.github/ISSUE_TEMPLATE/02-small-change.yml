@@ -1,0 +1,23 @@
+name: 小改动调整
+description: 用于预期明确的修复、样式或其他局部调整。
+title: "[调整] "
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: 当前表现
+      placeholder: 在 375px 宽的手机视口打开编辑页，底栏挡住了保存按钮。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期表现与验收方法
+      placeholder: 滚动到底部后能完整看到并点击保存按钮，保存成功后能看到新内容。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现线索
+      description: 可选。附操作步骤、截图、设备条件或已有行为约定。

@@ -1,0 +1,2 @@
+description = "交出当前工作"
+prompt = "请用 activate_skill 激活已安装的 issue-handoff，按该技能执行。输入为目标 Issue 链接。用户输入：{{args}}"

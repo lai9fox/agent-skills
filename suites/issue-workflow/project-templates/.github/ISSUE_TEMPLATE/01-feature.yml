@@ -1,0 +1,17 @@
+name: 新需求
+description: 从一个粗略想法开始，经过评审再实现。
+title: "[需求] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 原始想法
+      description: 写下谁遇到什么问题、希望能做什么。一句话也可以。
+      placeholder: 我想让用户能按月份筛选账单，再导出当前筛选结果。
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 已有线索
+      description: 可选。附使用场景、截图、已知约束或相关 Issue。
